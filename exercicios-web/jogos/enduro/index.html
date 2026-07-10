@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enduro - Corrida de Resistência</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>ENDURO</h1>
+    <p class="subtitle">Inspirado no clássico da Atari 2600 — ultrapasse o máximo de carros possível</p>
+
+    <div class="hud">
+      <div class="hud-item">
+        <span class="label">Carros ultrapassados</span>
+        <span id="score">0</span>
+      </div>
+      <div class="hud-item">
+        <span class="label">Dia</span>
+        <span id="day">1</span>
+      </div>
+      <div class="hud-item">
+        <span class="label">Meta do dia</span>
+        <span id="quota">10</span>
+      </div>
+      <div class="hud-item">
+        <span class="label">Velocidade</span>
+        <span id="speed">0</span>
+      </div>
+    </div>
+
+    <canvas id="game" width="400" height="600"></canvas>
+
+    <div id="message" class="message">
+      <div id="messageText">Ultrapasse carros para pontuar.
+Cumpra a meta de cada dia antes
+que a distância acabe!</div>
+      <button id="startBtn">Começar</button>
+    </div>
+
+    <div class="controls">
+      <p>&uarr; Acelerar &nbsp; &darr; Frear &nbsp; &larr; &rarr; Dirigir &nbsp; P Pausar</p>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
